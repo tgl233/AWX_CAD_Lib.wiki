@@ -1,1 +1,3 @@
-Welcome to the AWX_CAD_Lib wiki!
+Welcome to the **AWX_CAD_Lib** wiki!
+新建一个站的监测施工图时可以选择从模板库的的模板文件创建，施工图基本的框图会自动生成
+若有新的图形或表格出现时应对应添加到图形库文件中
